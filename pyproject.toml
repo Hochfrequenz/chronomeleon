@@ -48,7 +48,7 @@ disable_error_code = ["no-untyped-def", "no-untyped-call"]
 tests = ["pytest==9.2.0"]
 linting = [
     { include-group = "tests" },
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 type_check = ["mypy==2.5.0", "types-pytz==2026.6.0.20261217", { include-group = "tests" }]
 spell_check = ["codespell==2.4.3"]
